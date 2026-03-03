@@ -1,0 +1,99 @@
+@font-face {
+  font-family: 'Ivy Presto Display';
+  src: url('./assets/fonts/ivy-presto-display.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ivy Presto Display Light';
+  src: url('./assets/fonts/ivy-presto-display-light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Trebuchet MS';
+  src: url('./assets/fonts/trebuchet-ms-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ivy Presto Headline Light';
+  src: url('./assets/fonts/ivy-presto-headline-light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #44412e;
+  --text: #f6f2ee;
+  --text-muted: rgba(246, 242, 238, 0.68);
+  --accent: #d08c4c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 80%;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2.1rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+h1 {
+  font-family: 'Ivy Presto Headline Light', 'Ivy Presto Display Light', 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-size: 60px;
+  font-weight: 300;
+  font-style: normal;
+  color: #F3E9D7;
+}
+
+h2 {
+  font-family: 'Ivy Presto Headline Light', 'Ivy Presto Display Light', 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-style: normal;
+}
+
+p {
+  margin: 0 0 1rem;
+  font-family: 'Humanist 521', 'Gill Sans', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brewline Coffee Co — Menu</title>
+    <style>
+      :root {
+        --bg: #f2e9e2;
+        --text: #4a342f;
+        --muted: rgba(74, 52, 47, 0.7);
+        --card: #ffffff;
+        --accent: #d08c4c;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Humanist 521', 'Gill Sans', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: min(1120px, 92vw);
+        margin: 0 auto;
+      }
+
+      header {
+        padding: 2rem 0 1rem;
+      }
+
+      .page-title {
+        font-family: 'Ivy Presto Display Light', 'Ivy Presto Display', 'Inter', 'Segoe UI', system-ui, sans-serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin: 0 0 0.5rem;
+      }
+
+      .subtitle {
+        color: var(--muted);
+        margin: 0 0 2rem;
+      }
+
+      .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+      }
+
+      .menu-card {
+        background: var(--card);
+        border-radius: 20px;
+        padding: 1.5rem;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+        display: grid;
+        gap: 0.6rem;
+      }
+
+      .menu-card h3 {
+        margin: 0;
+      }
+
+      .menu-card p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .price {
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .category {
+        margin-bottom: 2rem;
+      }
+
+      .category h2 {
+        margin: 0 0 1rem;
+        font-family: 'Ivy Presto Display Light', 'Ivy Presto Display', 'Inter', 'Segoe UI', system-ui, sans-serif;
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.7rem 1.4rem;
+        border-radius: 999px;
+        background: #4a342f;
+        color: #f3e9d7;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 class="page-title">Menu</h1>
+        <p class="subtitle">Signature coffee, bakery, and all‑day favorites.</p>
+        <a class="back-link" href="/">Back to home</a>
+      </header>
+
+      <section class="category">
+        <h2>Coffee Bar</h2>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>Flat White</h3>
+            <p>Double espresso, velvety milk, silky foam.</p>
+            <span class="price">$4.50</span>
+          </div>
+          <div class="menu-card">
+            <h3>Latte Vanilla</h3>
+            <p>Vanilla syrup, double espresso, steamed milk.</p>
+            <span class="price">$5.35</span>
+          </div>
+          <div class="menu-card">
+            <h3>Cappuccino</h3>
+            <p>Classic roast, balanced and smooth.</p>
+            <span class="price">$4.10</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="category">
+        <h2>Bakery</h2>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>Signature Cupcakes</h3>
+            <p>Seasonal flavors baked daily.</p>
+            <span class="price">$4.90</span>
+          </div>
+          <div class="menu-card">
+            <h3>Butter Croissant</h3>
+            <p>Flaky layers, warm and golden.</p>
+            <span class="price">$3.60</span>
+          </div>
+          <div class="menu-card">
+            <h3>Morning Tart</h3>
+            <p>Fruit jam, almond cream, crisp crust.</p>
+            <span class="price">$4.20</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="category">
+        <h2>All‑day Breakfast</h2>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>Brunch Toasts</h3>
+            <p>Avocado, poached egg, microgreens.</p>
+            <span class="price">$8.00</span>
+          </div>
+          <div class="menu-card">
+            <h3>Matcha Latte</h3>
+            <p>Japanese matcha, milk, light sweetness.</p>
+            <span class="price">$6.00</span>
+          </div>
+          <div class="menu-card">
+            <h3>Cocoa</h3>
+            <p>Thick cocoa, marshmallow, caramel.</p>
+            <span class="price">$5.00</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

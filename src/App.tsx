@@ -7,7 +7,7 @@ function App() {
         <div className="container header__inner">
           <div className="brand">
             <img className="brand__icon" src="/images/coffeeCupIcon.png" alt="" />
-            <span className="brand__name">Brewline Coffee Co</span>
+            <span className="brand__name">BREWLINE COFFEE CO</span>
           </div>
           <nav className="nav">
             <a href="/menu.html">Menu</a>
@@ -66,38 +66,7 @@ function App() {
 
         <section className="section" id="menu">
           <div className="container">
-            <div className="menu-features">
-              <article>
-                <div className="menu-features__icon">
-                  <img src="/images/coffeeCup.png" alt="" />
-                </div>
-                <h3>Specialty Coffee</h3>
-                <p>Partner roasters. 100% Arabica. Precise extraction.</p>
-              </article>
-              <article>
-                <div className="menu-features__icon">
-                  <img src="/images/bakery.png" alt="" />
-                </div>
-                <h3>Morning Bakery</h3>
-                <p>Croissants, danishes, tarts and focaccia baked in‑house.</p>
-              </article>
-              <article>
-                <div className="menu-features__icon">
-                  <img src="/images/breakfast.png" alt="" />
-                </div>
-                <h3>All‑day Breakfast</h3>
-                <p>Start your morning — classics served until closing.</p>
-              </article>
-              <article>
-                <div className="menu-features__icon">
-                  <img src="/images/location.png" alt="" />
-                </div>
-                <h3>Fast Pickup</h3>
-                <p>Order ahead; be on your way in 15 minutes.</p>
-              </article>
-            </div>
-
-            <div className="menu-highlight__head">
+<div className="menu-highlight__head">
               <h2>Menu Highlights</h2>
               <p>Full menu available in‑store and online.</p>
             </div>
@@ -149,7 +118,7 @@ function App() {
         <section className="section section--alt" id="about">
           <div className="container about">
             <div className="about__text">
-              <h2>About us</h2>
+              <h2>About Our<br/>Bakery Cafe</h2>
               <p>
                 Brewline Coffee Co is a barista team that likes to talk about
                 coffee and share this mood. We roast the grain small
@@ -174,6 +143,12 @@ function App() {
                 <strong>1200+</strong>
                 <span>guests per week</span>
               </div>
+            </div>
+            <div className="about__image">
+              <img
+                src="/images/gallery11.png"
+                alt="About image"
+              />
             </div>
           </div>
         </section>

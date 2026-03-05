@@ -1,3 +1,8 @@
+@font-face {
+  font-family: 'Ivy Presto Headline Light';
+  src: url('./assets/fonts/ivy-presto-headline-light.otf') format('opentype');
+}
+
 .page {
   background: var(--bg);
   color: var(--text);
@@ -42,16 +47,19 @@
 }
 
 .brand__name {
-  font-size: 1.1rem;
-  font-family: 'Ivy Presto Display Light', 'Ivy Presto Display', 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-size: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: 600;
 }
 
 .nav {
   display: flex;
   gap: 1.2rem;
   font-weight: 500;
-  font-family: 'Trebuchet MS', 'Humanist 521', 'Gill Sans', 'Segoe UI', system-ui, sans-serif;
-  font-weight: 400;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
 }
 
 .nav a {
@@ -60,7 +68,7 @@
 }
 
 .nav a[href="#contacts"] {
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'Montserrat', sans-serif;
 }
 
 .nav a:hover {
@@ -87,16 +95,16 @@
 }
 
 .btn--ghost {
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  color: var(--text);
+  background: #f3e9d7;
+  color: black;
   box-shadow: none;
-  font-family: 'Open Sans', 'Inter', 'Segoe UI', system-ui, sans-serif;
-  font-weight: 400;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
 }
 
 .btn--light {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(243, 233, 215,);
   color: var(--text);
   box-shadow: none;
 }
@@ -292,9 +300,22 @@
   color: var(--text-muted);
 }
 
+.menu-highlight__head p {
+  font-size: 0.9rem;
+  font-family: 'Humanist 521', 'Gill Sans', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  color: var(--text-muted);
+}
+
 .about__text ul {
   padding-left: 1.2rem;
   color: var(--text-muted);
+}
+
+.about__image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
 }
 
 .about__stats {
@@ -304,6 +325,7 @@
 
 .about__stats strong {
   font-size: 2rem;
+  font-family: 'Ivy Presto Headline Light';
   display: block;
 }
 
@@ -382,6 +404,11 @@
   transform: translateY(-1px);
 }
 
+h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+}
+
 .footer {
   padding: 2.5rem 0 3rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
@@ -409,5 +436,125 @@
   .section__head {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 48px;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  .hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+/* Mobile L */
+@media (max-width: 425px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  .hero {
+    padding: 3rem 0 2rem;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+
+  .btn {
+    padding: 0.7rem 1.4rem;
+    font-size: 0.9rem;
+  }
+
+  .btn--ghost {
+    font-size: 0.8rem;
+  }
+}
+
+/* Mobile M */
+@media (max-width: 375px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .hero {
+    padding: 2.5rem 0 1.5rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+
+  .btn {
+    padding: 0.6rem 1.2rem;
+  }
+}
+
+/* Mobile S */
+@media (max-width: 320px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  h3 {
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    padding: 2rem 0 1rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  }
+
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .btn--ghost {
+    font-size: 0.7rem;
   }
 }
